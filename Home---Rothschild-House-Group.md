@@ -3,6 +3,6 @@
 
 Click [HERE](https://github.com/BenKitchener/Guides/wiki/IT-Guides) for IT Guides
 
-Click HERE for Guides relating to ICE Access
+Click [HERE](https://github.com/BenKitchener/Guides/wiki/ICE) for Guides relating to ICE Access
 
 Click HERE for Smart Card Guides
