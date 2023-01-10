@@ -1,7 +1,7 @@
 # Home - Rothschild House Group
 
 
-Click HERE for IT Guides
+Click [HERE](https://github.com/BenKitchener/Guides/wiki/IT-Guides) for IT Guides
 
 Click HERE for Guides relating to ICE Access
 
